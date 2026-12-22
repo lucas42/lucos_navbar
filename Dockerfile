@@ -3,7 +3,7 @@ FROM node:26-alpine AS build
 WORKDIR /
 COPY package* ./
 
-RUN npm install
+RUN npm ci
 
 COPY assets ./assets
 COPY *js ./
