@@ -5,7 +5,7 @@ orbs:
 jobs:
   test:
     docker:
-      - image: cimg/node:22.11
+      - image: cimg/node:26.15
     steps:
       - checkout
       - run:
